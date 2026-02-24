@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "site": "ar",
+    "crawled_at": "2026-02-24",
+    "viewport": "1440x900",
+    "framework": "nextjs",
+    "primaryFont": "Pretendard"
+  },
+  "colors": {
+    "text": [
+      "#000000",
+      "#222222",
+      "#333333",
+      "#555555",
+      "#666666",
+      "#676565",
+      "#888888",
+      "#999999",
+      "#ffffff"
+    ],
+    "background": [
+      "#ffffff",
+      "#000000",
+      "#f1f2f6",
+      "#f2f3f5",
+      "#f3f3f3",
+      "#f4f5f6",
+      "#666666",
+      "#b0b4b9"
+    ],
+    "border": [
+      "#e5e7eb",
+      "#e8e8e8",
+      "#d7d7d7",
+      "#cccccc",
+      "#c1c1c1",
+      "#222222",
+      "#000000",
+      "#ffffff"
+    ],
+    "brand": {
+      "red": "#f84343",
+      "red50": "#f84343cc",
+      "black": "#000000",
+      "white": "#ffffff"
+    }
+  },
+  "cssVariables": {
+    "colors": {
+      "--white": "#fff",
+      "--white-50": "#ffffff80",
+      "--black": "#000",
+      "--black-30": "#0000004d",
+      "--black-80": "#000c",
+      "--gray-10": "#f8f8f8",
+      "--gray-20": "#f0f0f0",
+      "--gray-30": "#e8e8e8",
+      "--gray-40": "#ccc",
+      "--gray-50": "#bbb",
+      "--gray-60": "#aaa",
+      "--gray-70": "#8d8d8d",
+      "--gray-80": "#7a7a7a",
+      "--gray-90": "#606060",
+      "--gray-100": "#222",
+      "--red": "#f84343",
+      "--red-50": "#f84343cc"
+    }
+  },
+  "layout": {
+    "bodyBackground": "#000000",
+    "bodyFont": "Pretendard, sans-serif",
+    "headerHeight": "90px",
+    "mainPadding": "0px 20px 96px",
+    "mainMarginTop": "128px",
+    "sectionPadding": "160px 0px 200px",
+    "borderRadiusScale": {
+      "sm": "4px",
+      "md": "8px",
+      "lg": "44px",
+      "xl": "48px",
+      "pill": "32px"
+    }
+  },
+  "header": {
+    "height": "90px",
+    "backgroundColor": "#ffffff",
+    "position": "fixed",
+    "zIndex": 9999
+  },
+  "navigation": {
+    "backgroundColor": "#000000",
+    "height": "90px",
+    "links": [
+      {
+        "label": "Solutions",
+        "href": "/solutions/aceTrader",
+        "color": "#000000",
+        "submenu": [
+          {
+            "label": "Robot Trader",
+            "href": "/solutions/aceTrader",
+            "color": "#888888"
+          },
+          {
+            "label": "Robot eXchange",
+            "href": "/solutions/aceExchange",
+            "color": "#888888"
+          },
+          {
+            "label": "Robot ADLIB",
+            "href": "/solutions/adlib",
+            "color": "#888888"
+          }
+        ]
+      },
+      {
+        "label": "Resources",
+        "href": "#",
+        "color": "#000000",
+        "submenu": [
+          {
+            "label": "Notice",
+            "href": "#",
+            "color": "#888888"
+          },
+          { "label": "FAQ", "href": "#", "color": "#888888" },
+          { "label": "자료실", "href": "#", "color": "#888888" },
+          { "label": "Blog", "href": "#", "color": "#888888" }
+        ]
+      },
+      {
+        "label": "Company",
+        "href": "#",
+        "color": "#000000",
+        "submenu": [
+          { "label": "회사소개", "href": "#", "color": "#888888" },
+          {
+            "label": "오시는길",
+            "href": "#",
+            "color": "#888888"
+          },
+          {
+            "label": "채용",
+            "href": "#",
+            "color": "#888888"
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "backgroundColor": "#ffffff",
+    "color": "#000000",
+    "address": "로봇 시뮬레이션 솔루션",
+    "businessNumber": "313-81-35670",
+    "email": "contact@robotsolutions.com",
+    "copyright": "Copyright ⓒ Robot Solutions All rights reserved.",
+    "links": [
+      "회사소개",
+      "이용약관",
+      "개인정보 처리방침",
+      "채용",
+      "Family Site"
+    ]
+  },
+  "buttons": [
+    {
+      "name": "primary",
+      "tag": "button",
+      "backgroundColor": "#000000",
+      "color": "#ffffff",
+      "borderRadius": "8px",
+      "padding": "13px 46px",
+      "fontSize": "16px",
+      "fontWeight": "400"
+    },
+    {
+      "name": "cta",
+      "tag": "button",
+      "className": "inquiry_btn",
+      "backgroundColor": "#000000",
+      "color": "#ffffff",
+      "borderRadius": "4px",
+      "padding": "18px 32px",
+      "fontSize": "22px",
+      "fontWeight": "600"
+    }
+  ],
+  "inputs": [
+    {
+      "type": "text",
+      "placeholder": "이름 (회사명)",
+      "backgroundColor": "#ffffff",
+      "color": "#222222",
+      "border": "1px solid #d7d7d7",
+      "borderRadius": "4px",
+      "padding": "0px 20px",
+      "fontSize": "16px"
+    },
+    {
+      "type": "textarea",
+      "placeholder": "문의내용",
+      "backgroundColor": "#ffffff",
+      "color": "#000000",
+      "border": "1px solid #d7d7d7",
+      "borderRadius": "4px",
+      "padding": "20px",
+      "fontSize": "16px"
+    }
+  ]
+}

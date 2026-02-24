@@ -1,26 +1,59 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Colors - Design tokens from ar-design.json */
+  --white: #fff;
+  --white-50: #ffffff80;
+  --black: #000;
+  --black-30: #0000004d;
+  --black-80: #000c;
+  --gray-10: #f8f8f8;
+  --gray-20: #f0f0f0;
+  --gray-30: #e8e8e8;
+  --gray-40: #ccc;
+  --gray-50: #bbb;
+  --gray-60: #aaa;
+  --gray-70: #8d8d8d;
+  --gray-80: #7a7a7a;
+  --gray-90: #606060;
+  --gray-100: #222;
+  --red: #f84343;
+  --red-50: #f84343cc;
+
+  /* Typography - CSS vars */
+  --h1: 700 48px/140% "Pretendard", sans-serif;
+  --h2: 700 40px/140% "Pretendard", sans-serif;
+  --h3: 700 32px/140% "Pretendard", sans-serif;
+  --h4: 800 28px/130% "Pretendard", sans-serif;
+  --h5: 700 22px/140% "Pretendard", sans-serif;
+  --p1: 500 20px/140% "Pretendard", sans-serif;
+  --p2: 500 18px/130% "Pretendard", sans-serif;
+  --p3: 500 16px/140% "Pretendard", sans-serif;
+  --body1: 500 14px/140% "Pretendard", sans-serif;
+  --body2: 500 13px/140% "Pretendard", sans-serif;
+  --caption1: 500 11px/140% "Pretendard", sans-serif;
+
+  /* Layout */
+  --header-height: 90px;
+  --main-margin-top: 128px;
+  --section-padding: 160px 0 200px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 44px;
+  --radius-xl: 48px;
+  --radius-pill: 32px;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-background: var(--white);
+  --color-foreground: var(--black);
+  --color-brand-red: var(--red);
+  --font-sans: "Pretendard", sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--black);
+  color: var(--white);
+  font-family: "Pretendard", sans-serif;
 }

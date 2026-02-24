@@ -1,0 +1,19 @@
+.button {
+  border: none;
+  cursor: pointer;
+  font-family: "Pretendard", sans-serif;
+  transition: opacity 0.2s;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.cta {
+  /* CTA 버튼 추가 스타일 */
+}

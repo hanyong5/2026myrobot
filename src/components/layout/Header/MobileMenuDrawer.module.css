@@ -1,0 +1,71 @@
+.drawerContent {
+  padding: 32px 24px;
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--gray-80);
+  transition: color 0.2s;
+}
+
+.closeBtn:hover {
+  color: var(--black);
+}
+
+.menuList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menuItem {
+  border-bottom: 1px solid var(--gray-20);
+}
+
+.menuLink {
+  display: block;
+  padding: 18px 0;
+  font: 600 18px/1.4 "Pretendard", sans-serif;
+  color: var(--black);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.menuLink:hover {
+  color: var(--red);
+}
+
+.submenu {
+  list-style: none;
+  margin: 0 0 12px 0;
+  padding: 0 0 8px 20px;
+  border-left: 2px solid var(--gray-30);
+}
+
+.submenu li {
+  margin-bottom: 4px;
+}
+
+.submenuLink {
+  display: block;
+  padding: 10px 0;
+  font: var(--body1);
+  color: var(--gray-80);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.submenuLink:hover {
+  color: var(--red);
+}

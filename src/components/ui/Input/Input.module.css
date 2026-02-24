@@ -1,0 +1,55 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font: var(--body1);
+  color: var(--gray-100);
+  font-weight: 500;
+}
+
+.input {
+  font-family: "Pretendard", sans-serif;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s;
+  background-color: #ffffff !important;
+}
+
+.input:focus {
+  border-color: var(--gray-70) !important;
+}
+
+.input::placeholder {
+  color: var(--gray-60);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.selectWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 40px !important;
+}
+
+.chevron {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gray-70);
+  font-size: 8px;
+  line-height: 1;
+  pointer-events: none;
+}

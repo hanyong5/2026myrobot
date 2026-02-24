@@ -1,0 +1,178 @@
+.header {
+  top: 0;
+  left: 0;
+  right: 0;
+  transition: background-color 0.2s ease;
+}
+
+.header:hover {
+  background-color: #ffffff !important;
+}
+
+.inner {
+  max-width: 1624px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.logo {
+  flex-shrink: 0;
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+}
+
+.nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 2rem;
+}
+
+.menuItem {
+  position: relative;
+}
+
+.menuLink {
+  text-decoration: none;
+  font: var(--p3);
+  color: var(--black);
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.menuLink::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--red);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.2s ease;
+}
+
+.menuItem:hover .menuLink {
+  color: var(--red);
+}
+
+.menuItem:hover .menuLink::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  list-style: none;
+  margin: 0;
+  padding: 12px 0;
+  min-width: 160px;
+  background: #f2f3f5;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+}
+
+.submenuLink {
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  font: var(--body1);
+  transition: color 0.2s;
+}
+
+.submenuLink:hover {
+  color: var(--red) !important;
+}
+
+.rightArea {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.langWrapper {
+  position: relative;
+}
+
+.langTrigger {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font: var(--p3);
+  color: var(--black);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.langTrigger .chevron {
+  opacity: 0.7;
+}
+
+.langOptions {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  list-style: none;
+  padding: 8px 0;
+  min-width: 80px;
+  background: #fff;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+}
+
+.langOptions li button {
+  display: block;
+  width: 100%;
+  padding: 8px 16px;
+  text-align: left;
+  font: var(--body1);
+  color: var(--black);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.langOptions li:hover button {
+  background: #f2f3f5;
+  color: var(--red);
+}
+
+/* 햄버거 - 데스크톱에서 숨김 */
+.hamburger {
+  display: none;
+}
+
+/* 반응형: 1024px 이하에서 햄버거 표시, GNB 숨김 → Drawer 사용 */
+@media (max-width: 1024px) {
+  .nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex !important;
+  }
+}

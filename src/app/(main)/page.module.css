@@ -1,0 +1,201 @@
+/* 메인 페이지 - 고급스럽고 감성적인 레이아웃 */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 히어로 하단 구분선 */
+.heroDivider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.15) 20%,
+    rgba(255, 255, 255, 0.15) 80%,
+    transparent
+  );
+  margin: 0 -20px;
+}
+
+/* 섹션 공통 */
+.section {
+  padding: 120px 0;
+}
+
+.sectionLabel {
+  font: 500 12px/1.4 "Pretendard", sans-serif;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font: 700 36px/1.3 "Pretendard", sans-serif;
+  color: #fff;
+  margin: 0 0 24px;
+  max-width: 480px;
+}
+
+.sectionDesc {
+  font: 500 18px/1.65 "Pretendard", sans-serif;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 520px;
+  margin: 0;
+}
+
+/* 솔루션 카드 그리드 */
+.solutionsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 64px;
+}
+
+@media (max-width: 900px) {
+  .solutionsGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 48px;
+  }
+}
+
+.solutionsGrid a {
+  color: inherit;
+}
+
+.solutionCard {
+  padding: 40px 36px;
+  border-radius: 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  height: 100%;
+}
+
+.solutionCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.solutionCard:nth-child(1) {
+  background: #1a1a1a;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.solutionCard:nth-child(2) {
+  background: linear-gradient(145deg, #2a2a2a 0%, #1f1f1f 100%);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.solutionCard:nth-child(3) {
+  background: #141414;
+  border: 1px solid rgba(248, 67, 67, 0.2);
+}
+
+.solutionCardTitle {
+  font: 600 20px/1.4 "Pretendard", sans-serif;
+  color: #fff;
+  margin: 0 0 12px;
+}
+
+.solutionCardDesc {
+  font: 400 15px/1.6 "Pretendard", sans-serif;
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0;
+}
+
+/* 인용 섹션 */
+.quoteSection {
+  padding: 140px 0;
+  text-align: center;
+}
+
+.quoteMark {
+  font: 300 64px/1 "Georgia", serif;
+  color: rgba(255, 255, 255, 0.2);
+  margin-bottom: -20px;
+}
+
+.quoteText {
+  font: 500 24px/1.7 "Pretendard", sans-serif;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 680px;
+  margin: 0 auto 32px;
+  font-style: italic;
+}
+
+.quoteAuthor {
+  font: 500 14px/1.4 "Pretendard", sans-serif;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* CTA 섹션 */
+.ctaSection {
+  padding: 100px 0 120px;
+}
+
+.ctaInner {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ctaTitle {
+  font: 700 32px/1.35 "Pretendard", sans-serif;
+  color: #fff;
+  margin: 0 0 20px;
+}
+
+.ctaDesc {
+  font: 500 17px/1.65 "Pretendard", sans-serif;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0 0 40px;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* 문의 섹션 - 고급스러운 배경 */
+.contactSection {
+  padding: 120px 0 140px;
+  background: linear-gradient(180deg, #0a0a0a 0%, #111 50%, #0d0d0d 100%);
+  margin: 0 -20px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.contactInner {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.contactLabel {
+  font: 500 11px/1.4 "Pretendard", sans-serif;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 12px;
+}
+
+.contactTitle {
+  font: 700 28px/1.4 "Pretendard", sans-serif;
+  color: #fff;
+  margin: 0 0 8px;
+}
+
+.contactSub {
+  font: 400 15px/1.6 "Pretendard", sans-serif;
+  color: rgba(255, 255, 255, 0.55);
+  margin: 0 0 40px;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
